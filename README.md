@@ -6,7 +6,6 @@ Experienced Java Full Stack Engineer with over 7 years of expertise in dynamic e
 
 • Proficient in Core Java, Spring Boot, Microservices, RESTful Web Services, Spring Security, Hibernate, JPA, JavaScript, HTML5, Bootstrap UI, jQuery, TypeScript, Angular, and Git.<br>
 • Extensive hands-on experience with MySQL, Oracle, and MongoDB databases.<br>
-• Knowledgeable in Apache Tomcat and Nginx servers.<br>
 • Familiarity with cloud technologies including AWS EC2, ELB, ACM, S3, with exposure to GCP Compute Engine, BigQuery, Cloud Storage, Composer, and Dataproc.<br>
 • Adept problem solver and quick learner, with strong debugging skills and a collaborative team player mindset.<br>
 
