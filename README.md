@@ -1,50 +1,14 @@
-<h2>Hi there, I am <a  href="https://vk46.github.io/" target="_blank">Vinay Kumar</a></h2>
+# 💫 About Me:
+I’m a Senior Software Engineer with 9+ years of experience designing, developing, and supporting enterprise-scale applications using Java 17, Spring Boot, Microservices, REST APIs, Angular, AWS, and GCP.<br><br>Throughout my career, I’ve worked on business-critical applications, building scalable, secure, and high-availability solutions across enterprise environments. I collaborate closely with product owners, business analysts, architects, QA engineers, DevOps teams, and stakeholders to translate business requirements into reliable and maintainable software solutions.
 
-Experienced Java Full Stack Engineer with over 7 years of expertise in dynamic environments, specializing in crafting innovative designs for customer-centric applications.
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=vk46&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=vk46&theme=gruvbox&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=vk46&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-**Key Skills:**
+---
+[![](https://komarev.com/ghpvc/?username=vk46&icon=0&color=0)](https://visitcount.itsvg.in)
 
-• Proficient in Core Java, Spring Boot, Microservices, RESTful Web Services, Spring Security, Hibernate, JPA, JavaScript, HTML5, Bootstrap UI, jQuery, TypeScript, Angular, and Git.<br>
-• Extensive hands-on experience with MySQL, Oracle, and MongoDB databases.<br>
-• Familiarity with cloud technologies including AWS EC2, ELB, ACM, S3, with exposure to GCP Compute Engine, BigQuery, Cloud Storage, Composer, and Dataproc.<br>
-• Adept problem solver and quick learner, with strong debugging skills and a collaborative team player mindset.<br>
-
-<h2>Tech Stack</h2>
-
-<div>
-  <img  alt="java" src ="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-  <img  alt="spring boot" src ="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-  <img  alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img  alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img  alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img  alt="Angular" src="https://img.shields.io/badge/angular-%2320232a.svg?style=for-the-badge&logo=angular&logoColor=%2361DAFB"/>
-  <img  alt="React" src="https://img.shields.io/badge/react-35495E?style=for-the-badge&logo=react&logoColor=4FC08D"/>
-  <img  alt="MySQL" src ="https://img.shields.io/badge/mySQL-%23336791.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img  alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img  alt="python" src ="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white"/>
-  <img  alt="aws" src ="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-  <img  alt="mui" src ="https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white"/>
-  <img  alt="bootstrap" src ="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img  alt="jenkins" src ="https://img.shields.io/badge/git-%23E34F26.svg?style=for-the-badge&logo=git&logoColor=white"/>
-  <img  alt="jenkins" src ="https://img.shields.io/badge/jenkins-%23E34F26.svg?style=for-the-badge&logo=jenkins&logoColor=white"/>
-</div>
-
-<h2>To connect with me</h2>
-
-<p align = "center">
-  
-[<img src ="https://img.shields.io/badge/portfolio-%23.svg?&style=for-the-badge&logo=&logoColor=white%22">](https://vk46.github.io/)
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/imvk46/)
-  
-</p>
-
-<h2>GitHub Stats</h2>
-
-![GitHub stats](https://github-readme-streak-stats.herokuapp.com/?user=vk46&theme=light&hide_border=true&card_width=330&date_format=M%20j%5B%2C%20Y%5D)
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vk46&layout=compact&theme=light&hide_border=true" alt="Vinay Top Languages"/><br>
-
-Glad to see you here! <p> <img src="https://komarev.com/ghpvc/?username=vk46" alt="vinay" /> ![GitHub User's stars](https://img.shields.io/github/stars/vk46) </p>
-
-<h2></h2>
-
-Last Edited on: Feb 09, 2024
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
